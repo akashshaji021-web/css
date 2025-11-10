@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Store Sales Calculation</title>
+</head>
+<body>
+  <h2>Online Store Sales Calculation</h2>
+
+  <script>
+    // Store item details
+    let tshirtCount = 5;
+    let tshirtPrice = 400;
+    let capCount = 3;
+    let capPrice = 150;
+
+    // Calculate initial total earnings
+    let totalEarnings = (tshirtCount * tshirtPrice) + (capCount * capPrice);
+    document.write("Total earnings: ₹" + totalEarnings + "<br>");
+
+    // Update t-shirt price
+    tshirtPrice = 450;
+
+    // Recalculate total earnings
+    totalEarnings = (tshirtCount * tshirtPrice) + (capCount * capPrice);
+    document.write("Updated total earnings: ₹" + totalEarnings);
+  </script>
+</body>
+</html>
