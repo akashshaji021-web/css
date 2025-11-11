@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sales Earnings Calculator</title>
+</head>
+<body>
+  <h2>Online Store Sales</h2>
+
+  <script>
+    let tshirtsSold = 5;
+    let tshirtPrice = 400;
+    let capsSold = 3;
+    let capPrice = 150;
+
+    let totalEarnings = (tshirtsSold * tshirtPrice) + (capsSold * capPrice);
+    document.write("<b>Total Earnings:</b> ₹" + totalEarnings + "<br>");
+
+    tshirtPrice = 450;
+    let updatedTotal = (tshirtsSold * tshirtPrice) + (capsSold * capPrice);
+    document.write("<b>Updated Total Earnings (after price change):</b> ₹" + updatedTotal);
+  </script>
+</body>
+</html>
